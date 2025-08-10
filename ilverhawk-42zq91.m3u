@@ -1,0 +1,10 @@
+#EXTM3U
+
+#EXTINF:-1 iso-id="GB-ENG" type-id="#001" tvg-logo="https://i.imgur.com/DytIRjz.png" group-title="Live Events",EFL Playlist
+XmoUNb2=|CZEtpIbapOqa&IqXW^68Wcyu6eVRCb2RdQ@SH~
+
+#EXTINF:-1 iso-id="US" type-id="#002" tvg-logo="https://i.imgur.com/Q9HGfE9.png" group-title="Live Events",NFL Playlist
+XmoUNb2=|CZEtpIbapOqa&IqgW^68Wcyu6eVRCb2RdQ@SH~
+
+#EXTINF:-1 iso-id="US" type-id="#009" tvg-logo="https://i.imgur.com/XOmVo8y.png" group-title="Live Events",UFC Fight Night
+XmoUNb2=|CZEtpIbapOqa&IqfZDB5Scyu6eVRCb2RdQ@SH~
